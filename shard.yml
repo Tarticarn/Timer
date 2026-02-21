@@ -7,6 +7,9 @@ authors:
 targets:
   timer:
     main: src/timer.cr
+dependencies:
+  raylib-cr:
+    github: sol-vin/raylib-cr
 
 crystal: '>= 1.19.1'
 
