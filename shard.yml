@@ -1,0 +1,13 @@
+name: timer
+version: 0.1.0
+
+authors:
+  - James Williams <jamesw000002@outlook.com>
+
+targets:
+  timer:
+    main: src/timer.cr
+
+crystal: '>= 1.19.1'
+
+license: MIT
